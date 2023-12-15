@@ -25,8 +25,8 @@ Scripts use the flatpak version of Discord as it's been made official.
 
 https://www.gamingonlinux.com/2023/10/discord-for-linux-gets-flathub-verified/
 
-# Minecraft
-Script downloads the official minecraft launcher and saves it to the desktop. This version downloads java automatically, but unlike the flatpak version it does store and remember your login info. The flatpak version only remembers the account and requires the password on every launch.
-
 ## Discover Overlay
 Discover Overlay is included for showing who's talking in a discord channel as Discord overlay is not supported on Linux.
+
+# Minecraft
+Script downloads the official minecraft launcher and saves it to the desktop. This version downloads java automatically, but unlike the flatpak version it does store and remember your login info. The flatpak version only remembers the account and requires the password on every launch.
