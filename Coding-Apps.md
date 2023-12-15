@@ -7,4 +7,4 @@ Codecs include the Firefox openh264, ffmpeg and mesa video acceleration.
 
 
 ### Older Intel
-`sudo dnf install libva-intel-driver` `sudo rpm-ostree install libva-intel-driver`
+`sudo dnf install libva-intel-driver` or `sudo rpm-ostree install libva-intel-driver` (kinoite)
