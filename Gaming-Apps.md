@@ -2,7 +2,7 @@
 Scripts use rpmfusion for normal Fedora spins while on Kinoite installs the flatpak version of steam and gamescope. As of late I've had ran into multiple dependency issues with steam on a fresh install.
 
 ## Enable Windows Games
-Under settings select "Compatibility" and finally toggle "Enable Steam Play for all other titles".
+Under settings select "Compatibility" and toggle "Enable Steam Play for all other titles".
 
 ## Steam bugs 
 If you run Steam and it doesn't open, run it from the terminal with `steam %U` or `flatpak run com.valvesoftware.Steam` and after logging in click "Steam" in upper left and settings and toggle off the below and restart steam.
