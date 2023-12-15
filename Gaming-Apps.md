@@ -1,6 +1,10 @@
 ## Steam
-
 Scripts use rpmfusion for normal Fedora spins while on Kinoite installs the flatpak version of steam and gamescope. As of late I've had ran into multiple dependency issues with steam on a fresh install.
+
+Special note: If you run Steam and it doesn't open run it from the terminal with `steam %U` or `flatpak run com.valvesoftware.Steam` and after logging in go into settings and toggle off the below and restart steam.
+
+`Enable GPU accelerated rendering in web views (requires restart)`
+`Enable hardware video decoding, if supported (requires restart)`
 
 
 ### Lutris
