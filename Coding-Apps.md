@@ -2,6 +2,11 @@
 
 Codecs include the Firefox openh264, ffmpeg and amd mesa video acceleration.
 
+### Nvidia
+`sudo dnf install nvidia-vaapi-driver` or `sudo rpm-ostree install nvidia-vaapi-driver` (kinoite)
+
+Note this is a wrapper as nvidia doesn't support vaapi. 
+
 ### Newer Intel
 `sudo dnf install intel-media-driver` or `sudo rpm-ostree install intel-media-driver` (kinoite)
 
