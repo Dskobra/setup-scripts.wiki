@@ -22,3 +22,6 @@ Scripts use the flatpak version of Lutris as it's officially supported and provi
 Scripts use the flatpak version of Discord as it's been made official.
 
 https://www.gamingonlinux.com/2023/10/discord-for-linux-gets-flathub-verified/
+
+## Discover Overlay
+Discover Overlay is included for showing who's talking in a discord channel as Discord overlay is not supported on Linux.
