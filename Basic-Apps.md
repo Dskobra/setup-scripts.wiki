@@ -29,4 +29,4 @@ Save this as `/etc/polkit-1/rules.d/90-corectrl.rules` and replace the line INSE
 
 `amdgpu.ppfeaturemask=0xffffffff`
 
-Lastly edit using vim, nano or kwrite/kate (without sudo for the latter 2 as they are designed to not be run as root and simply request the password when saving) and loook for `GRUB_CMDLINE_LINUX`
+Lastly edit using vim, nano or kwrite/kate (without sudo for the latter 2 as they are designed to not be run as root and simply request the password when saving) and look for `GRUB_CMDLINE_LINUX`. Add after, but before the last parenthesis of "rhgb quiet" the line `amdgpu.ppfeaturemask=0xffffffff`
