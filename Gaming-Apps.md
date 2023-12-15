@@ -1,4 +1,4 @@
-### Steam
+# Steam
 Scripts use rpmfusion for normal Fedora spins while on Kinoite installs the flatpak version of steam and gamescope. As of late I've had ran into multiple dependency issues with steam on a fresh install.
 
 ## Enable Windows Games
