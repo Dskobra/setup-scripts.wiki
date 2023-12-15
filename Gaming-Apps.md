@@ -18,7 +18,10 @@ https://github.com/flathub/com.valvesoftware.Steam/issues/1139
 ## GoOverlay
 GoOverlay provides a graphical way to configure and enable Mangohud fps meter for all games.
 # Lutris
-Scripts use the flatpak version of Lutris as it's officially supported and provides a more up to date experience. Much like Steam with ProtonUp-Qt you can use it to download newer and older versions of the community version of proton. By default newer versions of Lutris download the latest version, but there is a short delay. It also applies the latest version to all games. Unfortunately as far as I'm aware it can't be disabled.
+Scripts use the flatpak version of Lutris as it's officially supported and provides a more up to date experience. Much like Steam with ProtonUp-Qt you can use it to download newer and older versions of the community version of proton for Lutris. Just change Steam in the drop-down box to Lutris and select "Add version". ONLY USE THE VERSIONS WITH "LoL" AT THE END FOR LEAGUE OF lEGENDS. AGAIN THESE ARE CUSTOM PATCHED ONLY FOR LEAGUE OF LEGENDS.
+
+
+By default newer versions of Lutris download the latest version, but there is a short delay. It also applies the latest version to all games. Unfortunately as far as I'm aware it can't be disabled.
 
 # Discord
 Scripts use the flatpak version of Discord as it's been made official.
