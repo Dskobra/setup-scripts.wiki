@@ -1,6 +1,8 @@
 ## Basic Apps
 
+### Kate/Gwenview
 
+For some reason the basic image viewer Gwenview isn't installed by default in Kinoite. This provides an option to install it along with Kate a more advanced text editor then Kwrite.
 
 ### XFCE Plugins
 
