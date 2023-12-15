@@ -5,3 +5,8 @@ Scripts use rpmfusion for normal Fedora spins while on Kinoite installs the flat
 
 ### Lutris
 Scripts use the flatpak version of Lutris as it's officially supported and provides a more up to date experience.
+
+### Discord
+Scripts use the flatpak version of Discord as it's been made official.
+
+https://www.gamingonlinux.com/2023/10/discord-for-linux-gets-flathub-verified/
