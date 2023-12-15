@@ -2,7 +2,7 @@
 Scripts use rpmfusion for normal Fedora spins while on Kinoite installs the flatpak version of steam and gamescope. As of late I've had ran into multiple dependency issues with steam on a fresh install.
 
 ## Enable Windows Games
-Under settings select "Compatibility" and toggle "Enable Steam Play for all other titles".
+Under settings select "Compatibility" and toggle "Enable Steam Play for all other titles". You may also use ProtonUp-Qt to download the latest community build of Proton (the compatibility tools for running Windows games). These are updated more frequently then Valves version as they tend to like to test it very thoroughly. Often these will include support for the latest games (for example Diablo IV public beta supported was added the same day) or experimental fixes.
 
 ## Steam bugs
 
