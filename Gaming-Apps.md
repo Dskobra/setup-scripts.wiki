@@ -4,7 +4,9 @@ Scripts use rpmfusion for normal Fedora spins while on Kinoite installs the flat
 ## Enable Windows Games
 Under settings select "Compatibility" and toggle "Enable Steam Play for all other titles".
 
-## Steam bugs 
+## Steam bugs
+
+### Steam doesn't open or closes right away
 If you run Steam and it doesn't open, run it from the terminal with `steam %U` or `flatpak run com.valvesoftware.Steam` and after logging in click "Steam" in upper left and settings and toggle off the below and restart steam.
 
 `Enable GPU accelerated rendering in web views (requires restart)`
