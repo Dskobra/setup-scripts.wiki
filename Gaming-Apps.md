@@ -14,7 +14,9 @@ A while back ago a bug was found with the embedded version of chromium that Stea
 
 https://github.com/flathub/com.valvesoftware.Steam/issues/1139
 
-
+# Mangohud
+## GoOverlay
+GoOverlay provides a graphical way to configure and enable Mangohud fps meter for all games.
 # Lutris
 Scripts use the flatpak version of Lutris as it's officially supported and provides a more up to date experience.
 
