@@ -9,10 +9,10 @@ Special note: If you run Steam and it doesn't open, run it from the terminal wit
 `Enable hardware video decoding, if supported (requires restart)`
 
 
-### Lutris
+# Lutris
 Scripts use the flatpak version of Lutris as it's officially supported and provides a more up to date experience.
 
-### Discord
+# Discord
 Scripts use the flatpak version of Discord as it's been made official.
 
 https://www.gamingonlinux.com/2023/10/discord-for-linux-gets-flathub-verified/
