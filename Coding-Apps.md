@@ -1,6 +1,6 @@
 ## Codecs
 
-Codecs include the Firefox openh264, ffmpeg and mesa video acceleration.
+Codecs include the Firefox openh264, ffmpeg and amd mesa video acceleration.
 
 ### Newer Intel
 `sudo dnf install intel-media-driver` or `sudo rpm-ostree install intel-media-driver` (kinoite)
