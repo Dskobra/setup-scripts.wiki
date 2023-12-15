@@ -22,3 +22,9 @@ source: https://rpmfusion.org/Howto/Multimedia?highlight=%28%5CbCategoryHowto%5C
 Scripts use the flatpak version which is more up to date and it includes dvd playback (libdvdcss) without having to resort to the rpmfusion tainted repo.
 
 https://discourse.flathub.org/t/does-libdvdcss2-come-with-the-vlc-flatpak/4034
+
+
+### OBS Studio
+Scripts use the flatpak version which is officially supported by the OBS Project.
+"OBS Studio is officially distributed as a Flatpak on Flathub and a PPA for Ubuntu 20.04 and newer."
+https://obsproject.com/download#linux
