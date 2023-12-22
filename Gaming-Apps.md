@@ -23,11 +23,6 @@ Much like Steam with ProtonUp-Qt you can use it to download newer and older vers
 
 By default newer versions of Lutris download the latest version, but there is a short delay (few hours or a day). It also applies the latest version to all games. Unfortunately as far as I'm aware it can't be disabled.
 
-# Discord
-Scripts use the flatpak version of Discord as it's been made official.
-
-https://www.gamingonlinux.com/2023/10/discord-for-linux-gets-flathub-verified/
-
 ## Discover Overlay
 Discover Overlay is included for showing who's talking in a discord channel as Discord overlay is not supported on Linux.
 
