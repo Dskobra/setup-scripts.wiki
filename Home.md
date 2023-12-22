@@ -7,3 +7,5 @@ These scripts currently only support Fedora. Both regular releases/spins and imm
 Some applications are substituted for a flatpak version for various reasons. Please check the related section for info.
 
 ## Fedora Kinoite
+
+The nature of Kinoite heavily encourages the use of flatpak and containers. With how long it takes to install an app as a layer it's far faster and easier to simply use flatpak. By default the scripts will install the flatpak version.
