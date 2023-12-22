@@ -19,6 +19,7 @@ More up to date and flatpak version is officially supported by OBS.
 "OBS Studio is officially distributed as a Flatpak on Flathub and a PPA for Ubuntu 20.04 and newer." https://obsproject.com/download#linux
 
 ## Gaming Apps
+
 ### Lutris
 More up to date. 
 
