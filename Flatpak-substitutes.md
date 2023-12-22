@@ -36,7 +36,7 @@ More up to date.
 ### QOwnNotes
 More up to date.
 
-## Coding APps
+## Coding Apps
 
 ### Geany
 More up to date. Current one in fedora is 1.38 while latest is 2.0.
