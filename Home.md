@@ -4,6 +4,8 @@ These scripts currently only support Fedora. Both regular releases/spins and imm
 
 ## Fedora Workstation/Spins
 
+## Fedora Kinoite
+
 ### Notes
 
 
