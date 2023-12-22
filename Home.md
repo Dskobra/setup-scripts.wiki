@@ -8,7 +8,7 @@ These scripts currently only support Fedora. Both regular releases/spins and imm
 
 The following apps are included as a flatpak:
 
-* 
+* Dropbox
 ## Fedora Kinoite
 
 ### Notes
