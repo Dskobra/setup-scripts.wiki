@@ -5,17 +5,18 @@
 Scripts use the flatpak version of dropbox over the rpmfusion version. The packaged version at times has been broken and plugins deprecated (caja-dropbox). One of the biggest issues I've had is on KDE the tray icon flashes endlessly, fails to display connection status. The flatpak version doesn't seem to have these problems. https://discussion.fedoraproject.org/t/official-dropbox-package-doesnt-install-in-fedora-37/69314
 
 ### Transmissionbt
-Flatpak version is more up to date.
+More up to date.
 
 ## Multimedia Apps
 
 ### VLC Media Player
-Scripts use the flatpak version which is more up to date and it includes dvd playback (libdvdcss) without having to resort to the rpmfusion tainted repo.
+More up to date and it includes dvd playback (libdvdcss) without having to resort to the rpmfusion tainted repo.
 
 https://discourse.flathub.org/t/does-libdvdcss2-come-with-the-vlc-flatpak/4034
 
 ### OBS Studio
-Scripts use the flatpak version which is officially supported by the OBS Project. "OBS Studio is officially distributed as a Flatpak on Flathub and a PPA for Ubuntu 20.04 and newer." https://obsproject.com/download#linux
+More up to date and flatpak version is officially supported by OBS. 
+"OBS Studio is officially distributed as a Flatpak on Flathub and a PPA for Ubuntu 20.04 and newer." https://obsproject.com/download#linux
 
 ## Gaming Apps
 ### Lutris
