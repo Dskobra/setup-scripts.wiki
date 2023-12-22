@@ -2,7 +2,7 @@ Welcome to the setup-scripts wiki!
 
 These scripts currently only support Fedora. Both regular releases/spins and immutable (Kinoite only).
 
-## 
+## Fedora Workstation/Spins
 
 ### Notes
 
