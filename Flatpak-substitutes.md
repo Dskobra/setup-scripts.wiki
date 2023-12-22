@@ -12,6 +12,17 @@ https://discourse.flathub.org/t/does-libdvdcss2-come-with-the-vlc-flatpak/4034
 ## OBS Studio
 Scripts use the flatpak version which is officially supported by the OBS Project. "OBS Studio is officially distributed as a Flatpak on Flathub and a PPA for Ubuntu 20.04 and newer." https://obsproject.com/download#linux
 
+# Lutris
+Scripts use the flatpak version of Lutris as it's officially supported and provides a more up to date experience. Much like Steam with ProtonUp-Qt you can use it to download newer and older versions of the community version of proton for Lutris. Just change Steam in the drop-down box to Lutris and select "Add version". _**IT IS ABSOLUTELY CRITICAL YOU ONLY USE THE VERSIONS WITH "LoL" OR "lol" IN THE NAME FOR LEAGUE OF LEGENDS. AGAIN THESE ARE CUSTOM PATCHED ONLY FOR LEAGUE OF LEGENDS.**_
+
+
+By default newer versions of Lutris download the latest version, but there is a short delay (few hours or a day). It also applies the latest version to all games. Unfortunately as far as I'm aware it can't be disabled.
+
+# Discord
+Scripts use the flatpak version of Discord as it's been made official.
+
+https://www.gamingonlinux.com/2023/10/discord-for-linux-gets-flathub-verified/
+
 ## LibreOffice
 Scripts use the flatpak version as it's generally more up to date.
 
