@@ -18,3 +18,9 @@ Flatpaks are currently not compatible with the host connector such as gnome-brow
 ### k3b
 
 No flatpak available.
+
+
+## Coding Apps
+
+###  C/C++, openJDK 17, Python and RPM Build Tools
+These are largely distro provided and built.
