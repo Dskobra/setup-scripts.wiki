@@ -20,3 +20,6 @@ Same as LibreOffice flatpak version gets more frequent updates.
 
 ## Geany
 Scripts use the flatpak version of Geany as fedora only includes the older 1.38 (as of this writing). The latest is 2.0.
+
+## GtkHash
+Scripts use the flatpak provided one as it's slightly more up to date.
