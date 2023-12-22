@@ -4,6 +4,11 @@ These scripts currently only support Fedora. Both regular releases/spins and imm
 
 ## Fedora Workstation/Spins
 
+### Flatpak substitutes
+
+The following apps are included as a flatpak:
+
+* 
 ## Fedora Kinoite
 
 ### Notes
