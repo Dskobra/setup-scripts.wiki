@@ -22,5 +22,6 @@ No flatpak available.
 
 ## Coding Apps
 
-###  C/C++, openJDK 17, Python and RPM Build Tools
-These are largely distro provided and built.
+###  Language Tools and GitHub Desktop
+These are largely distro provided and built. For github desktop logging in has largely been an issue least for me and appears i'm not the only one.
+https://github.com/shiftkey/desktop/issues/759
