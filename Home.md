@@ -4,7 +4,7 @@ These scripts currently only support Fedora. Both regular releases/spins and imm
 
 ## Fedora Workstation/Spins
 
-Some applications are substituted for a flatpak version for various reasons. Please check the related section for info.
+Some applications are substituted for a flatpak version for various reasons. Please check the "Workstation/Spins Packages" section.
 
 ## Fedora Kinoite
 
