@@ -6,7 +6,7 @@ List of non flatpak related packages the script installs and why over flatpak.
 No flatpak available
 
 ## Nvidia Driver
-No flatpak available
+No flatpak available and likely never will be due to being a kernel module.
 
 ## Internet Apps
 
