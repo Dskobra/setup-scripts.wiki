@@ -1,4 +1,4 @@
-
+Apps and their reasoning to why they are installed as flatpak for non kinoite spins.
 ## Internet Apps
 
 ### Dropbox
