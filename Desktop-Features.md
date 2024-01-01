@@ -59,9 +59,9 @@ This includes extra xfce panel plugins. Such as the whisker menu (a more classic
 
 Like KDE Multimedia I avoid installing parole for the same reasons as Dragon Player. And again none of these are required for viewing/playing media.
 
-* asunder
-* pragha
-* xfburn
-* pavucontrol
+* asunder- audio cd ripper
+* pragha - gtk music manager
+* xfburn - simple cd burning tool for xfce
+* pavucontrol - volume control for pulse audio (also works with pipewire)
 
 
