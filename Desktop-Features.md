@@ -25,7 +25,7 @@ Extra kde applications for media based activities. Note: These are not required 
 
 ### KDE EMail/Contacts
 
-This auto installs the KDE PIM group or personal information management apps which includes kmail and kontact email/contact apps. Also includes the kgpg program for creating a personal key that lets you encrypt files and emails.
+This auto installs the KDE PIM group or personal information management apps which includes clients for managing emails and contacts. Also includes the kgpg program for creating a personal key that lets you encrypt files and emails.
 
 ### XFCE Plugins
 
