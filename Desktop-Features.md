@@ -13,12 +13,13 @@ Extra KDE Applications that may not be installed by default.
 ### KDE Multimedia Support
 * digikam
 * elsia-player
-*gwenview
+* gwenview
 * k3b
-kamera
-kamoso
-kolourpaint
-kf5-kipi-plugins
+* kamera
+* kamoso
+* kolourpaint
+* kf5-kipi-plugins
+
 Multimedia support for KDE.
 
 
