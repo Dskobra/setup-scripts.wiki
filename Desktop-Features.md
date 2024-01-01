@@ -11,6 +11,9 @@ Extra KDE Applications that may not be installed by default.
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
 ### KDE Multimedia Support
+
+Extra kde applications for media based activities. Note: These are not required for playing audio, video or viewing images. They are just developed by the KDE Project and therefore have integration with KDE.
+
 * digikam - digital photo manager
 * elsia-player - audio player
 * gwenview - simple image viewer
