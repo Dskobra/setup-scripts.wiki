@@ -44,6 +44,9 @@ Also known as KDE PIM or KDE Personal Information Management. This largely inclu
 * seahorse - gnome app for managing encryption keys
 * transmission - BitTorrent client
 * xarchiver - xfce tool for handling archives
+* mugshot - login/account profile pictures
+* menulibre - menu editor
+* MissionCenter - gtk4 based system monitor.
 * xfce4-clipman-plugin - clipboard manager plugin for xfce panel
 * xfce4-dict-plugin - xfce panel plugin for querying dictionary services
 
