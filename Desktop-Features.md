@@ -32,6 +32,8 @@ Also known as KDE PIM or KDE Personal Information Management. This largely inclu
 
 ### XFCE Applications
 
+Few notes. Geany and transmission are removed/replaced with flatpak version as they are more up to date and mugshot has to be built from source as it's not provided by Fedora nor RPMFusion.
+
 * atril - simple document viewer for the mate desktop
 * catfish - file search tool
 * claws-mail - gtk based email application. also installs several plugins.
