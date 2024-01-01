@@ -52,7 +52,7 @@ Also known as KDE PIM or KDE Personal Information Management. This largely inclu
 
 ### XFCE Plugins
 
-This installs xarchiver, menulibre, flatpak (not preinstalled in fedora xfce spin) , mugshot (for login pictures. It's not available in fedora/rpmfusion so it downloads it and builds it) and the group pattern for "Extra Plugins for Xfce panel". Also installs MissionCenter from flathub a more advanced system monitor app.
+This includes extra xfce panel plugins. Such as the whisker menu (a more classic start menu with search bar), battery monitor, weather, xfdashboard (gnome shell like overview) etc.
 
 
 
