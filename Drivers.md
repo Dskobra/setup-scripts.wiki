@@ -1,4 +1,4 @@
-### Corectrl
+### AMD CPUS and/or GPUs with Corectrl
 
 Advanced tuning control software for AMD CPUs/GPUs. Please follow the wiki here to set it up.
 
