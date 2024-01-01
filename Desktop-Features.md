@@ -11,14 +11,14 @@ Extra KDE Applications that may not be installed by default.
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
 ### KDE Multimedia Support
-* digikam
-* elsia-player
-* gwenview
-* k3b
-* kamera
-* kamoso
-* kolourpaint
-* kf5-kipi-plugins
+* digikam - digital photo manager
+* elsia-player - audio player
+* gwenview - simple image viewer
+* k3b - CD/DVD/Blue-Ray burning application
+* kamera - digital camera support
+* kamoso - take pictures/videos with webcam
+* kolourpaint - simple paint program for kde
+* kf5-kipi-plugins - digikam plugins
 
 
 ### XFCE Plugins
