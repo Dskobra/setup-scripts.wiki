@@ -57,5 +57,9 @@ This includes extra xfce panel plugins. Such as the whisker menu (a more classic
 
 ### XFCE Multimedia
 
+* asunder
+* pragha
+* xfburn
+* pavucontrol
 
 
