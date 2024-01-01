@@ -12,7 +12,7 @@ Extra KDE Applications that may not be installed by default.
 
 ### KDE Multimedia Support
 
-Extra kde applications for media based activities. Note: These are not required for playing audio, video or viewing images. They are just developed by the KDE Project and therefore have integration with KDE.
+Extra kde applications for media based activities. Note: These are not required for playing audio, video or viewing images. They are just developed by the KDE Project and therefore have integration and support with KDE. Also Dragon Player is not included due to VLC Media Player in the multimedia section which includes full encrypted playback.
 
 * digikam - digital photo manager
 * elsia-player - audio player
