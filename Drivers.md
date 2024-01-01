@@ -2,7 +2,7 @@
 
 Please follow the wiki here to set it up.
 
-https://gitlab.com/corectrl/corectrl/-/wikis/Setup
+
 
 `polkit.addRule(function(action, subject) {
     if ((action.id == "org.corectrl.helper.init" ||
@@ -18,6 +18,8 @@ Save this as `/etc/polkit-1/rules.d/90-corectrl.rules` and replace the line INSE
 
 Lastly edit using vim, nano or kwrite/kate (without sudo for the latter 2 as they are designed to not be run as root and simply request the password when saving) and look for `GRUB_CMDLINE_LINUX`. Add after, but before the last parenthesis of "rhgb quiet" the line `amdgpu.ppfeaturemask=0xffffffff`. The finished line should look like this. `GRUB_CMDLINE_LINUX="rhgb quiet amdgpu.ppfeaturemask=0xffffffff"
 `
+
+https://gitlab.com/corectrl/corectrl/-/wikis/Setup
 
 
 ### Nvidia
