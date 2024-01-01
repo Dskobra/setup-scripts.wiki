@@ -1,10 +1,8 @@
-Welcome to the setup-scripts wiki!
-
 These scripts currently only support Fedora KDE (including Kinoite) and XFCE spins.
 
-## Fedora Spins
+## Fedora KDE/XFCE Spins
 
-Some applications are substituted for a flatpak version for various reasons. Please check the "Fedora Flatpak Packages" section.
+Some applications are substituted for a flatpak version for various reasons. Please check the "Fedora Flatpak Packages" section if you are curious.
 
 ## Fedora Kinoite
 
