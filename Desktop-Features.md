@@ -32,21 +32,20 @@ Also known as KDE PIM or KDE Personal Information Management. This largely inclu
 
 ### XFCE Applications
 
-* atril
-catfish
-* claws-mail
-* galculator
-* mousepad
-* geany
-* gparted
-* mousepad
-* pidgin
-* ristretto
-* seahorse
-* transmission
-* xarchiver
-* xfce4-clipman-plugin
-* xfce4-dict-plugin
+* atril - simple document viewer for the mate desktop
+* catfish - file search tool
+* claws-mail - gtk based email application. also installs several plugins.
+* galculator - gtk based calculator
+* mousepad - simple text editor for xfce
+* geany - lightweight ide based on gtk
+* gparted - gnome partition editor for formating drives
+* pidgin - gtk based im client
+* ristretto - image viewer for xfce
+* seahorse - gnome app for managing encryption keys
+* transmission - BitTorrent client
+* xarchiver - xfce tool for handling archives
+* xfce4-clipman-plugin - clipboard manager plugin for xfce panel
+* xfce4-dict-plugin - xfce panel plugin for querying dictionary services
 
 ### XFCE Plugins
 
