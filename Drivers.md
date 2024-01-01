@@ -25,3 +25,5 @@ Lastly edit using vim, nano or kwrite/kate (without sudo for the latter 2 as the
 ### Nvidia
 
 Nvidia is pretty straight forward. Run `sudo nvidia-xconfig` to create the configuration file and `sudo nvidia-xconfig --cool-bits=4` to enable the fan control in the nvidia-settings app. Reboot and done.
+
+Note: Kinoite users will need to restart once to enable the new layer for the driver and again after running nvidia-xconfig.
