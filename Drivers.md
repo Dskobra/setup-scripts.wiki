@@ -1,9 +1,5 @@
 ### AMD CPUS and/or GPUs with Corectrl
 
-Please follow the wiki here to set it up.
-
-
-
 `polkit.addRule(function(action, subject) {
     if ((action.id == "org.corectrl.helper.init" ||
          action.id == "org.corectrl.helperkiller.init") &&
