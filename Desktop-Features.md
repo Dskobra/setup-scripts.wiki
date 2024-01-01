@@ -10,7 +10,7 @@ Extra KDE Applications that may not be installed by default.
 * kate - advanced text editor
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
-### KDE Multimedia Support
+### KDE Multimedia
 
 Extra kde applications for media based activities. Note: These are not required for playing audio, video or viewing images. They are just developed by the KDE Project and therefore have integration and support with KDE. Also Dragon Player is not included due to VLC Media Player in the multimedia section which includes full encrypted playback.
 
@@ -56,6 +56,8 @@ This includes extra xfce panel plugins. Such as the whisker menu (a more classic
 
 
 ### XFCE Multimedia
+
+Like KDE Multimedia I avoid installing parole for the same reasons as Dragon Player. And again none of these are required for viewing/playing media.
 
 * asunder
 * pragha
