@@ -16,8 +16,6 @@ https://gitlab.com/corectrl/corectrl/-/wikis/Setup
 
 Save this as `/etc/polkit-1/rules.d/90-corectrl.rules` and replace the line INSERT_GROUP_NAME with your group name. Typically if it's a personal computer it will be your username.
 
-### AMD GPUs
-
 Lastly edit using vim, nano or kwrite/kate (without sudo for the latter 2 as they are designed to not be run as root and simply request the password when saving) and look for `GRUB_CMDLINE_LINUX`. Add after, but before the last parenthesis of "rhgb quiet" the line `amdgpu.ppfeaturemask=0xffffffff`. The finished line should look like this. `GRUB_CMDLINE_LINUX="rhgb quiet amdgpu.ppfeaturemask=0xffffffff"
 `
 
