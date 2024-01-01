@@ -55,4 +55,7 @@ Also known as KDE PIM or KDE Personal Information Management. This largely inclu
 This includes extra xfce panel plugins. Such as the whisker menu (a more classic start menu with search bar), battery monitor, weather, xfdashboard (gnome shell like overview) etc.
 
 
+### XFCE Multimedia
+
+
 
