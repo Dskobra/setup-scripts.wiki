@@ -25,10 +25,10 @@ Extra kde applications for media based activities. Note: These are not required 
 
 ### KDE EMail/Contacts
 
-* Kmail - email client for kde.
-* kontact - contact organizer for kde.
+Also known as KDE PIM or KDE Personal Information Management. This largely includes the kmail kde email client and kontact for storing contacts in. Also includes the kgpg program for creating a personal key that lets you encrypt files and emails and plugins for handling emails in outlook.
 
-This auto installs the KDE PIM group or personal information management apps which includes clients for managing emails and contacts. Also includes the kgpg program for creating a personal key that lets you encrypt files and emails.
+* kmail - email client for kde.
+* kontact - contact organizer for kde.
 
 ### XFCE Plugins
 
