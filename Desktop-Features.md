@@ -1,6 +1,12 @@
 ### KDE Applications
 
-For some reason the basic image viewer Gwenview isn't installed by default in Kinoite. This provides an option to install it along with Kate a more advanced text editor then Kwrite.
+Extra KDE Applications that may not be installed by default. 
+* Konversation - im client
+* krdc - remote desktop client
+* krusader - advanced file manager
+* Okular - simple document viewer
+* ktorrent - BitTorrent client
+* kmouth - text-to-speech program.
 
 ### XFCE Plugins
 
