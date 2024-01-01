@@ -1,3 +1,5 @@
+These are all extra applications for KDE and XFCE. None of these are required, but do enhance or integrate well with the desktop.
+
 ### KDE Applications
 
 Extra KDE Applications that may not be installed by default. 
