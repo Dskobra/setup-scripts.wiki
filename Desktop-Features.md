@@ -20,8 +20,6 @@ Extra KDE Applications that may not be installed by default.
 * kolourpaint
 * kf5-kipi-plugins
 
-Multimedia support for KDE.
-
 
 ### XFCE Plugins
 
