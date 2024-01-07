@@ -1,4 +1,4 @@
-### AMD CPUS and/or GPUs with Corectrl
+### AMD CPUS/GPUs with Corectrl
 
 `polkit.addRule(function(action, subject) {
     if ((action.id == "org.corectrl.helper.init" ||
