@@ -33,6 +33,7 @@ Also known as KDE PIM or KDE Personal Information Management. This largely inclu
 * kmail - email client for kde.
 * kontact - contact organizer for kde.
 
+# XFCE Bonuses
 ### XFCE Applications
 
 Few notes. Geany and transmission are removed/replaced with flatpak versions as they are more up to date and mugshot is downloaded and built from source as it's not provided by Fedora nor RPMFusion.
