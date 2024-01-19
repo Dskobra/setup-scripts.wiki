@@ -1,4 +1,4 @@
-These are all extra applications for KDE and XFCE. None of these are required, but do enhance or integrate well with the desktop.
+These are all extra plugins and bonus applications for KDE, XFCE and Mate.
 
 ### KDE Applications
 
