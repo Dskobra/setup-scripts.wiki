@@ -6,4 +6,4 @@ Some applications are substituted for a flatpak version for various reasons. Ple
 
 ## Fedora Silverblue/Kinoite/Sericea/Onyx etc
 
-The nature of Kinoite heavily encourages the use of flatpak and containers. With how long it takes to install an app as a layer it's far faster and easier to simply use flatpak. By default the scripts will install the majority of apps with the flatpak version with a few exceptions. Check the "Fedora Kinoite Packages" for info.
+The nature of distros built using ostree heavily encourages the use of flatpak and containers. With how long it takes to install an app as a layer it's far faster and easier to simply use flatpak. By default the scripts will install the majority of apps with the flatpak version with a few exceptions. Check the "Fedora Kinoite Packages" for info.
