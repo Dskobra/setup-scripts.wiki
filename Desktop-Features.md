@@ -70,11 +70,11 @@ Like KDE Multimedia I avoid installing parole for the same reasons as Dragon Pla
 
 ### Mate Applications
 
-* firewall-applet
-* mate-menu
-* multimedia-menus
-* sensors-applet
-* mate-utils
-pidgin
-pluma-plugins
+* firewall-applet - firewall panel plugin
+* sensors-applet - hardware sensors panel plugin
+* mate-menu - advanced menu
+* multimedia-menus submenus for multimedia apps
+* mate-utils - sub package for several mate utilities such as dictionary, disk usage analyzer and system log
+* pidgin - im client
+* pluma-plugins - plugins for pluma text editor
 
