@@ -1,5 +1,6 @@
 These are all extra plugins and bonus applications for KDE, XFCE and Mate.
 
+# KDE Bonuses
 ### KDE Applications
 
 Extra KDE Applications that may not be installed by default. 
