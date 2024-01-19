@@ -8,8 +8,8 @@ Under settings select "Compatibility" and toggle "Enable Steam Play for all othe
 ### Steam doesn't open, closes right away or crashes during download
 A while back ago a bug was found with the embedded version of chromium that Steam uses for it's interface. On first run Steam may crash right after building the pins, crash during download or just not open. You'll have to run it from the terminal with `steam %U` or `flatpak run com.valvesoftware.Steam` and after logging in click "Steam" in upper left and settings and toggle off the below and restart steam.
 
-`Enable GPU accelerated rendering in web views (requires restart)`
-`Enable hardware video decoding, if supported (requires restart)`
+* `Enable GPU accelerated rendering in web views (requires restart)`
+* `Enable hardware video decoding, if supported (requires restart)`
 
 https://github.com/flathub/com.valvesoftware.Steam/issues/1139
 
