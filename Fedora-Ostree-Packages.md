@@ -1,6 +1,6 @@
 List of non flatpak related packages the script installs and why over flatpak.
 
-## Drivers
+### Drivers
 
 ## Corectrl
 No flatpak available
