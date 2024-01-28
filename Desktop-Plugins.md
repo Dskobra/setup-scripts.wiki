@@ -1,7 +1,6 @@
 These are all extra plugins and bonus applications for KDE, XFCE and Mate.
 
-# KDE Bonuses
-### KDE Applications
+### KDE
 
 Extra KDE Applications that may not be installed by default. 
 * krdc - remote desktop client
