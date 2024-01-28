@@ -22,11 +22,6 @@ Extra KDE Applications that may not be installed by default.
 * xfce panel plugins - several for various things like hardware monitoring,
 email, weather clipboard etc
 
-### XFCE Plugins
-
-This includes extra xfce panel plugins. Such as the whisker menu (a more classic start menu with search bar), battery monitor, weather, xfdashboard (gnome shell like overview) etc.
-
-
 ### Mate
 
 * sensors-applet - hardware sensors panel plugin
