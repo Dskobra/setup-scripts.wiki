@@ -31,4 +31,4 @@ Note: Kinoite users will need to restart once to enable the new layer for the dr
 gtk based app for creating pictures/videos with your camera.
 
 ### Kamoso
-qt based app for creating pictures/videos with your camera.
+Qt based app for creating pictures/videos with your camera.
