@@ -19,8 +19,8 @@ Extra KDE Applications that may not be installed by default.
 * seahorse - gnome app for managing encryption keys
 * mugshot - login/account profile pictures
 * menulibre - menu editor
-* xfce4-clipman-plugin - clipboard manager plugin for xfce panel
-* xfce4-dict-plugin - xfce panel plugin for querying dictionary services
+* xfce panel plugins - several for various things like hardware monitoring,'
+email, weather etc
 
 ### XFCE Plugins
 
