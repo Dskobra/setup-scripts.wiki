@@ -10,10 +10,7 @@ Extra KDE Applications that may not be installed by default.
 * kontact - kde email, address and calendar app
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
-# XFCE Bonuses
-### XFCE Applications
-
-Few notes. Geany and transmission are removed/replaced with flatpak versions as they are more up to date and mugshot is downloaded and built from source as it's not provided by Fedora nor RPMFusion.
+### XFCE
 
 * catfish - file search tool
 * galculator - gtk based calculator
