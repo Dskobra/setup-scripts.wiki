@@ -8,14 +8,14 @@ No flatpak available
 ## Nvidia Driver
 No flatpak available and likely never will be due to being a kernel module.
 
-## Internet Apps
+# Internet Apps
 
-### Brave Browser
+## Brave Browser
 Flatpaks are currently not compatible with the host connector such as gnome-browser-connector or plasma-browser-integration. Host connectors allows the web browser to communicate with the desktop using apps such as gs connect or kde connect. These apps allow things like media player integration in the tray and communication with the kde connect phone app to pause/play media in your browser from your phone.
 
-## Multimedia Apps
+# Multimedia Apps
 
-### k3b
+## k3b
 
 No flatpak available.
 
