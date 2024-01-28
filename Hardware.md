@@ -25,3 +25,10 @@ https://gitlab.com/corectrl/corectrl/-/wikis/Setup
 Nvidia is pretty straight forward. Run `sudo nvidia-xconfig` to create the configuration file and `sudo nvidia-xconfig --cool-bits=4` to enable the fan control in the nvidia-settings app. Reboot and done.
 
 Note: Kinoite users will need to restart once to enable the new layer for the driver and again after running nvidia-xconfig.
+
+
+### Cheese
+gtk based app for creating pictures/videos with your camera.
+
+### Kamoso
+qt based app for creating pictures/videos with your camera.
