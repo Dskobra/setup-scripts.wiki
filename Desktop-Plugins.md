@@ -7,20 +7,9 @@ Extra KDE Applications that may not be installed by default.
 * krdc - remote desktop client
 * kmouth - text-to-speech program.
 * kate - advanced text editor
-* signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
-
-### KDE Multimedia
-
-Extra kde applications for media based activities. Note: These are not required for playing audio, video or viewing images. They are just developed by the KDE Project and therefore have integration and support with KDE. Also Dragon Player is not included due to VLC Media Player in the multimedia section which includes full encrypted playback.
-
-* digikam - digital photo manager
-* elsia-player - audio player
 * gwenview - simple image viewer
-* k3b - CD/DVD/Blue-Ray burning application
-* kamera - digital camera support
-* kamoso - take pictures/videos with webcam
-* kolourpaint - simple paint program for kde
-* kf5-kipi-plugins - digikam plugins
+* kontact - kde email, address and calendar app
+* signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
 ### KDE EMail/Contacts
 
