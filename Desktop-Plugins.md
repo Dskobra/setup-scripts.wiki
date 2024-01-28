@@ -39,10 +39,8 @@ Like KDE Multimedia I avoid installing parole for the same reasons as Dragon Pla
 * xfburn - simple cd burning tool for xfce
 * pavucontrol - volume control for pulse audio (also works with pipewire)
 
-# Mate Bonuses
-### Mate Applications
+### Mate
 
-* firewall-applet - firewall panel plugin
 * sensors-applet - hardware sensors panel plugin
 * mate-menu - advanced menu
 * multimedia-menus - submenus for multimedia apps
