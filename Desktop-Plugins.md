@@ -30,15 +30,6 @@ Few notes. Geany and transmission are removed/replaced with flatpak versions as 
 This includes extra xfce panel plugins. Such as the whisker menu (a more classic start menu with search bar), battery monitor, weather, xfdashboard (gnome shell like overview) etc.
 
 
-### XFCE Multimedia
-
-Like KDE Multimedia I avoid installing parole for the same reasons as Dragon Player. And again none of these are required for viewing/playing media.
-
-* asunder- audio cd ripper
-* pragha - gtk music manager
-* xfburn - simple cd burning tool for xfce
-* pavucontrol - volume control for pulse audio (also works with pipewire)
-
 ### Mate
 
 * sensors-applet - hardware sensors panel plugin
@@ -49,7 +40,3 @@ Like KDE Multimedia I avoid installing parole for the same reasons as Dragon Pla
 * pluma-plugins - plugins for pluma text editor
 * caja-beesu - gksu extension
 * caja-share - caja extension for easily sharing folders via samba
-
-
-### Compiz
- Compiz window compositor and emerald theme manager for desktop effects.
