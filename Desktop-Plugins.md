@@ -33,7 +33,6 @@ This includes extra xfce panel plugins. Such as the whisker menu (a more classic
 * mate-menu - advanced menu
 * multimedia-menus - submenus for multimedia apps
 * mate-utils - sub package for several mate utilities such as dictionary, disk usage analyzer and system log
-* pidgin - im client
-* pluma-plugins - plugins for pluma text editor
 * caja-beesu - gksu extension
 * caja-share - caja extension for easily sharing folders via samba
+* compiz/emerald - fancy window compositor for cool effects and emerald for themes
