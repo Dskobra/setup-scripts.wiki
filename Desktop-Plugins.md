@@ -4,11 +4,7 @@ These are all extra plugins and bonus applications for KDE, XFCE and Mate.
 ### KDE Applications
 
 Extra KDE Applications that may not be installed by default. 
-* konversation - im client
 * krdc - remote desktop client
-* krusader - advanced file manager
-* okular - simple document viewer
-* ktorrent - BitTorrent client
 * kmouth - text-to-speech program.
 * kate - advanced text editor
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
