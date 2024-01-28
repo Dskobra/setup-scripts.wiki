@@ -11,13 +11,6 @@ Extra KDE Applications that may not be installed by default.
 * kontact - kde email, address and calendar app
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
-### KDE EMail/Contacts
-
-Also known as KDE PIM or KDE Personal Information Management. This largely includes the kmail kde email client and kontact for storing contacts in. Also includes the kgpg program for creating a personal key that lets you encrypt files and emails and plugins for handling emails in outlook.
-
-* kmail - email client for kde.
-* kontact - contact organizer for kde.
-
 # XFCE Bonuses
 ### XFCE Applications
 
