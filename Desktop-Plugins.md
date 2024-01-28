@@ -16,21 +16,13 @@ Extra KDE Applications that may not be installed by default.
 
 Few notes. Geany and transmission are removed/replaced with flatpak versions as they are more up to date and mugshot is downloaded and built from source as it's not provided by Fedora nor RPMFusion.
 
-* atril - simple document viewer for the mate desktop
 * catfish - file search tool
-* claws-mail - gtk based email application. also installs several plugins.
 * galculator - gtk based calculator
 * mousepad - simple text editor for xfce
-* geany - lightweight ide based on gtk
-* gparted - gnome partition editor for formating drives
-* pidgin - gtk based im client
 * ristretto - image viewer for xfce
 * seahorse - gnome app for managing encryption keys
-* transmission - BitTorrent client
-* xarchiver - xfce tool for handling archives
 * mugshot - login/account profile pictures
 * menulibre - menu editor
-* MissionCenter - gtk4 based system monitor.
 * xfce4-clipman-plugin - clipboard manager plugin for xfce panel
 * xfce4-dict-plugin - xfce panel plugin for querying dictionary services
 
