@@ -1,3 +1,5 @@
+Please refer to the documentation for more information/setup.
+
 # CoreCtrl 
 
 https://gitlab.com/corectrl/corectrl/-/wikis/Setup
