@@ -1,10 +1,13 @@
-* CoreCtrl https://gitlab.com/corectrl/corectrl/-/wikis/Setup
+# CoreCtrl 
 
-* Fedora Nvidia - https://rpmfusion.org/Howto/NVIDIA?highlight=%28%5CbCategoryHowto%5Cb%29#Installing_the_drivers
+https://gitlab.com/corectrl/corectrl/-/wikis/Setup
 
-* openSUSE Nvidia https://en.opensuse.org/SDB:NVIDIA_drivers
+# Nvidia
+* Fedora - https://rpmfusion.org/Howto/NVIDIA?highlight=%28%5CbCategoryHowto%5Cb%29#Installing_the_drivers
 
-* Debian Nvidia https://wiki.debian.org/NvidiaGraphicsDrivers
+* openSUSE - https://en.opensuse.org/SDB:NVIDIA_drivers
+
+* Debian - https://wiki.debian.org/NvidiaGraphicsDrivers
 
 
 ### Cheese
