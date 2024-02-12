@@ -1,4 +1,4 @@
-These are all extra plugins and bonus applications for KDE, XFCE and Mate.
+These are all extra plugins and bonus applications for KDE, XFCE and Mate that may not be preinstalled.
 
 ### KDE
 
