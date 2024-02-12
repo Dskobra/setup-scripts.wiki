@@ -13,10 +13,6 @@ A while back ago a bug was found with the embedded version of chromium that Stea
 
 https://github.com/flathub/com.valvesoftware.Steam/issues/1139
 
-# Mangohud
-## GoOverlay
-GoOverlay provides a graphical way to customize and enable Mangohud fps meter for all games.
-
 # Lutris
 Lutris is a game management program. It has many scripts or "runners" that are easily find able in the search bar for installing various games. Much like Steam with ProtonUp-Qt you can use it to download newer and older versions of the community version of proton for Lutris. Just change Steam in the drop-down box to Lutris and select "Add version". _**IT IS ABSOLUTELY CRITICAL YOU ONLY USE THE VERSIONS WITH "LoL" OR "lol" IN THE NAME FOR LEAGUE OF LEGENDS. AGAIN THESE ARE CUSTOM PATCHED ONLY FOR LEAGUE OF LEGENDS.**_
 
