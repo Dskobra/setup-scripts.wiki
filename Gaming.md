@@ -23,8 +23,5 @@ Lutris is a game management program. It has many scripts or "runners" that are e
 
 By default newer versions of Lutris download the latest version, but there is a short delay (few hours or a day). It also applies the latest version to all games. It can be disabled, but they won't offer support if you do.
 
-# Discover Overlay
-Discover Overlay is included for showing who's talking in a discord channel as Discord overlay is not supported on Linux.
-
 # Minecraft
 Script downloads the official minecraft launcher and saves it to the desktop. This version downloads java automatically, but unlike the flatpak version it does store and remember your login info. The flatpak version only remembers the account and requires the password on every launch.
