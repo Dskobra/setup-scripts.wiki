@@ -1,4 +1,4 @@
-List of extra applications that are included for KDE, XFCE and Mate that may not be preinstalled. Note only KDE, XFCE and Mate applications are provided. This doesn't mean these scripts won't work on other desktops just these are the few I've used.
+List of extra applications that are included for KDE, XFCE and Mate that may not be preinstalled. Note only KDE, XFCE and Mate applications are provided. This doesn't mean these scripts won't work on other desktops just these are the few desktops I've used.
 
 ### KDE
 
