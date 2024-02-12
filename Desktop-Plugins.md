@@ -1,4 +1,4 @@
-These are all extra plugins and bonus applications for KDE, XFCE and Mate that may not be preinstalled.
+List of extra applications that are installed for KDE, XFCE and Mate that may not be preinstalled. Note only KDE, XFCE and Mate applications are provided. This doesn't mean these scripts won't work on other desktops just these are the few I've used.
 
 ### KDE
 
