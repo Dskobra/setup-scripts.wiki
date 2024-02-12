@@ -1,1 +1,1 @@
-These scripts were originally for quickly installing packages on Fedora after a reinstall. Now they support Debian and openSUSE and include several popular applications.
+These scripts were originally for quickly installing packages on Fedora after a reinstall. Now they support Debian, openSUSE and include several popular applications.
