@@ -1,6 +1,6 @@
 List of extra applications that are included for KDE, XFCE and Mate that may not be preinstalled. Note only KDE, XFCE and Mate applications are provided. This doesn't mean these scripts won't work on other desktops just these are the few desktops I've used.
 
-## KDE 
+# KDE 
 
 ### Core Apps
 Extra KDE Applications that may not be installed by default. 
@@ -13,7 +13,7 @@ Extra KDE Applications that may not be installed by default.
 * kamoso        _ web cam software
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
-### Mate
+# Mate
 
 * sensors-applet - hardware sensors panel plugin
 * mate-menu - advanced menu
