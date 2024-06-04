@@ -12,18 +12,6 @@ Extra KDE Applications that may not be installed by default.
 * kamoso        _ web cam software
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
-### XFCE
-
-* catfish - file search tool
-* galculator - gtk based calculator
-* mousepad - simple text editor for xfce
-* ristretto - image viewer for xfce
-* seahorse - gnome app for managing encryption keys
-* mugshot - login/account profile pictures
-* menulibre - menu editor
-* xfce panel plugins - several for various things like hardware monitoring,
-email, weather clipboard etc
-
 ### Mate
 
 * sensors-applet - hardware sensors panel plugin
