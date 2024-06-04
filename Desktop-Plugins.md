@@ -1,13 +1,13 @@
 List of extra applications that are included for KDE, XFCE and Mate that may not be preinstalled. Note only KDE, XFCE and Mate applications are provided. This doesn't mean these scripts won't work on other desktops just these are the few desktops I've used.
 
-### KDE
+### KDE Core Apps
 
 Extra KDE Applications that may not be installed by default. 
-* krdc - remote desktop client
-* kmouth - text-to-speech program.
-* kate - advanced text editor
-* gwenview - simple image viewer
-* kontact - kde email, address and calendar app
+* krdc          - remote desktop client
+* kate          - advanced text editor
+* gwenview      - simple image viewer
+* okular        - simple document viewer
+* kolourpaint   - paint app
 * signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
 ### XFCE
