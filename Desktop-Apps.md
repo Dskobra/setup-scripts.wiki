@@ -19,7 +19,18 @@ List of basic packages to be installed for KDE, GNOME and Mate Core Apps
 * Contacts
 * Calculator
 * Text Editor
-
+* Extensions
+Connections
+Characters
+Font Viewer
+Evince
+Image Viewer (Loupe)
+Maps
+Snapshot
+File Roller
+dconf-editor
+Logs
+Disk Usage Analyzer
 # Mate
 
 * sensors-applet - hardware sensors panel plugin
