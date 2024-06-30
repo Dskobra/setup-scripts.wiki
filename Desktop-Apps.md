@@ -1,9 +1,6 @@
 List of basic packages to be installed for KDE, GNOME and Mate Core Apps
 
 # KDE 
-
-### Core Apps
-General KDE Applications for most uses that may not be installed by default.
 * ark           - archive manager
 * kcalc         - calculator
 * krdc          - remote desktop client
