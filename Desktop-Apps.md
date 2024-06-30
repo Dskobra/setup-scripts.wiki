@@ -1,4 +1,4 @@
-List of packages to be installed for KDE, GNOME and Mate Core Apps
+List of basic packages to be installed for KDE, GNOME and Mate Core Apps
 
 # KDE 
 
