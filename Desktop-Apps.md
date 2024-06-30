@@ -3,7 +3,7 @@ List of extra applications that are included for KDE, XFCE and Mate that may not
 # KDE 
 
 ### Core Apps
-Extra KDE Applications that may not be installed by default. 
+General KDE Applications for most uses that may not be installed by default. 
 * krdc          - remote desktop client
 * kate          - advanced text editor
 * gwenview      - simple image viewer
