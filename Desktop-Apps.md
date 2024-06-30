@@ -14,6 +14,8 @@ General KDE Applications for most uses that may not be installed by default.
 * kleopatra     - key manager
 * kamoso        - web cam software
 
+
+# GNOME
 # Mate
 
 * sensors-applet - hardware sensors panel plugin
