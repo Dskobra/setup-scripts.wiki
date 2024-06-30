@@ -41,3 +41,4 @@ List of basic packages to be installed for KDE, GNOME and Mate Core Apps
 * caja-beesu - gksu extension
 * caja-share - caja extension for easily sharing folders via samba
 * compiz/emerald - fancy window compositor for cool effects and emerald for themes
+* fuse           - for running appimages.
