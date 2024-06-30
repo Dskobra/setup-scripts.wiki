@@ -3,14 +3,16 @@ List of extra applications that are included for KDE, XFCE and Mate that may not
 # KDE 
 
 ### Core Apps
-General KDE Applications for most uses that may not be installed by default. 
+General KDE Applications for most uses that may not be installed by default.
+* ark           - archive manager
+* kcalc         - calculator
 * krdc          - remote desktop client
 * kate          - advanced text editor
 * gwenview      - simple image viewer
 * okular        - simple document viewer
 * kolourpaint   - paint app
 * kleopatra     - key manager
-* kamoso        _ web cam software
+* kamoso        - web cam software
 
 # Mate
 
