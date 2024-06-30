@@ -13,6 +13,12 @@ List of basic packages to be installed for KDE, GNOME and Mate Core Apps
 
 
 # GNOME
+* clocks
+* Calendar
+* Weather
+*Contacts
+Calculator
+* Text Editor
 # Mate
 
 * sensors-applet - hardware sensors panel plugin
