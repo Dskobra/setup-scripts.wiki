@@ -1,3 +1,3 @@
-These scripts were originally for helping me quickly install my most frequently used packages on Fedora after a reinstall. Now they are a collection of popular applications for Fedora, openSUSE and Debian.
+These scripts were originally for helping me quickly install my most frequently used packages on Fedora after a reinstall. Now they are a collection of popular applications for Fedora and Debian.
 
 Most packages are installed from the distros or community maintained/unofficial repository. On Fedora Atomic Desktops (Silverblue, Kinoite etc) they are installed with the flathub version unless it is not available.
