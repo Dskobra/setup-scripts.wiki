@@ -11,7 +11,6 @@ Extra KDE Applications that may not be installed by default.
 * kolourpaint   - paint app
 * kleopatra     - key manager
 * kamoso        _ web cam software
-* signon-kwallet-extension - allows sso (single sign on) web accounts to use kwallet for storing credentials.
 
 # Mate
 
