@@ -31,8 +31,10 @@ tldr; flatpak is a way to install programs for various Linux distros without hav
 Following are provided as either appimages or prebuilt and compressed in a zip or tar.gz/xz file.
 
 * WoWUp
-* Warcraft Logs
+* Warcraft Logs 
 * Weak Auras Companion
 * NetBeans
 * Intellij Idea Community Edition
 * Pycharm Community Edition
+
+Nodejs is also provided with the nvm script.
