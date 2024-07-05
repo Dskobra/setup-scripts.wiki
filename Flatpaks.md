@@ -11,7 +11,7 @@ tldr; way to install programs for various Linux Distros without having to test/r
 ### Cons
 * Drivers, kernel modules etc can't be delivered this way.
 * Some apps like Intellij Idea are unable to see the system openjdk despite having system permissions enabled.
-* Firefox and Chrome based browsers that have either Gnome Shell Integration or Plasma Integration installed are unable to connect to the native host connector. That simply means you won't get things like notifications or ability to pause/stop media playback from the desktop or install gnome extensions (you can still install from fedora/debian repos or manually copy them into ~/.local/share/gnome-shell/extensions/
+* Firefox and Chrome based browsers that have either Gnome Shell Integration or Plasma Integration installed are unable to connect to the native host connector. That simply means you won't get things like notifications or ability to pause/stop media playback from the desktop or install gnome extensions (you can still install from fedora/debian repos or manually copy them into `~/.local/share/gnome-shell/extensions/`
 
 ## Distro Packaged
 
