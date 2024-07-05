@@ -2,9 +2,19 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/Flatpak) "Flatpak is a [u
 
 tldr; way to install programs for various Linux Distros without having to test/repackage them.
 
+## Flatpak pros/cons
 ### Pros
 *  Some developers officially support the flatpak release. Discord, OBS Studio and Lutris are verified ones.
+
 
 ### Cons
 * Drivers, kernel modules etc can't be delivered this way.
 * Some apps like Intellij Idea are unable to see the system openjdk despite having system permissions enabled.
+
+
+## Distro/Community packaged
+
+### Pros
+
+### Cons
+* Requires an active maintainer. Packages in Fedora/rpmfusion and Debian often are not the original authors and push updates when they can. This means updates might be slower or bit behind on releasing updates. Not really a major con, but sometimes this causes people to fill out bug reports thats been fixed by the original author just not in the distros version.
