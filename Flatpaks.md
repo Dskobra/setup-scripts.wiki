@@ -3,8 +3,7 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/Flatpak) "Flatpak is a [u
 tldr; way to install programs for various Linux Distros without having to test/repackage them.
 
 ### Pros
-* 
-
+*  Some developers officially support the flatpak release. Discord, OBS Studio and Lutris are verified ones.
 
 ### Cons
 * Drivers, kernel modules etc can't be delivered this way.
