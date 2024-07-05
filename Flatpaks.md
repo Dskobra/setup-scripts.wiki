@@ -13,9 +13,13 @@ tldr; way to install programs for various Linux Distros without having to test/r
 * Some apps like Intellij Idea are unable to see the system openjdk despite having system permissions enabled.
 
 
-## Distro/Community packaged
+## Distro Packaged
 
 ### Pros
+* Packaged for your distro.
+* Better system integration.
+* No fiddling with extra permissions.
 
 ### Cons
 * Requires an active maintainer. Packages in Fedora/rpmfusion and Debian often are not the original authors and push updates when they can. This means updates might be slower or bit behind on releasing updates. Not really a major con, but sometimes this causes people to fill out bug reports thats been fixed by the original author just not in the distros version.
+* Might require setting up a 3rd party repository like rpmfusion or contrib non-free on Debian to see the package or have additional support with codecs.
