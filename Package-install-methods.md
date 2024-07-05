@@ -25,4 +25,4 @@ tldr; flatpak is a way to install programs for various Linux distros without hav
 
 ### Cons
 * Requires an active maintainer. Packages in Fedora/rpmfusion and Debian often are not the original authors and push updates when they can. This means updates might be slower or bit behind on releasing updates. Not really a major con, but sometimes this causes people to fill out bug reports thats been fixed by the original author just not in the distros version.
-* Might require setting up a 3rd party repository like rpmfusion or enabling contrib non-free on Debian, downloading an appimage or zip file with a prebuilt program. Also if you download a deb/rpm package online you likely won't get updates unless there's instructions for enabling a repository.
+* Might require setting up a 3rd party repository like rpmfusion or enabling contrib non-free on Debian. Also if you download a deb/rpm package online you likely won't get updates unless there's instructions for enabling a repository.
