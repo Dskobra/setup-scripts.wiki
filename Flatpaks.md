@@ -3,7 +3,9 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/Flatpak) "Flatpak is a [u
 tldr; way to install programs for various Linux Distros without having to test/repackage them.
 
 ### Pros
-
+* 
 
 
 ### Cons
+* Drivers, kernel modules etc can't be delivered this way.
+* Some apps like Intellij Idea are unable to see the system openjdk despite having system permissions enabled.
