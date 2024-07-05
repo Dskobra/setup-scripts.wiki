@@ -6,7 +6,7 @@ tldr; way to install programs for various Linux Distros without having to test/r
 
 ### Pros
 * Some developers officially support the flatpak release. Discord, OBS Studio and Lutris are verified ones.
-* Flathub is community maintained and therefore is able to provide full codec support with ffmpeg and mesa (amd hardware video acceleration) without fear of litigation. Companies like [Red Hat](https://www.phoronix.com/news/Fedora-Disable-Bad-VA-API) have to provide reduced codec support to avoid legal issues.
+* Flathub is community maintained and therefore is able to provide full codec support with ffmpeg and mesa (amd hardware video acceleration) without fear of litigation. Companies like [Red Hat](https://www.phoronix.com/news/Fedora-Disable-Bad-VA-API) have to provide [reduced codec support](https://discussion.fedoraproject.org/t/difference-between-ffmpeg-free-and-ffmpeg-libs/74311/2) to avoid legal issues.
 
 ### Cons
 * Drivers, kernel modules etc can't be delivered this way.
