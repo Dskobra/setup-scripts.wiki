@@ -3,9 +3,10 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/Flatpak) "Flatpak is a [u
 tldr; way to install programs for various Linux Distros without having to test/repackage them.
 
 ## Flatpak pros/cons
-### Pros
-*  Some developers officially support the flatpak release. Discord, OBS Studio and Lutris are verified ones.
 
+### Pros
+* Some developers officially support the flatpak release. Discord, OBS Studio and Lutris are verified ones.
+* Flathub is community maintained and therefore is able to provide full codec support with ffmpeg and mesa (amd hardware video acceleration) without fear of litigation. Companies like [Red Hat](https://www.phoronix.com/news/Fedora-Disable-Bad-VA-API) have to provide reduced codec support to avoid legal issues.
 
 ### Cons
 * Drivers, kernel modules etc can't be delivered this way.
