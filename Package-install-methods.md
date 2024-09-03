@@ -6,6 +6,8 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/Flatpak)
 
 tldr; flatpak is a way to install programs for various Linux distros without having to test/repackage them for each distro. Most packages flatpak is the default package format aside from the development section and few apps listed at the bottom of this page.
 
+**Note: Packages are marked with [n] for native, [f] flatpak and [o] for appimages, prebuilt binaries etc.**
+
 ## flatpak
 
 ### Pros
